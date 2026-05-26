@@ -19,7 +19,11 @@ public class Employee extends Person{
         System.out.println("SSN: " +ssn);
         System.out.println("Salary: " +salary);
         if(salary>average)
-            System.out.println("Name: ");
+            System.out.println("Salary: Above Average");
         else if(salary<average)
+            System.out.println("Salary: Below Average");
+        else
+            System.out.println("Salary: The same as Average");
+        System.out.println();
     }
 }
